@@ -13,6 +13,9 @@ These are the materials needed for the project:
 ![lcd](https://user-images.githubusercontent.com/49627097/164115039-37cce333-8399-43a5-bcc0-d1350d520513.png)
 4. x1 JoyStick
 ![joystick](https://user-images.githubusercontent.com/49627097/164115047-c9e6b5e6-d86e-42b2-b206-65f616761784.png)
+5. x1 Bu
+![buzzer](https://user-images.githubusercontent.com/49627097/164115324-eec13cb8-60df-4e5b-9087-2385ea323a14.jpg)
+zzer
 
 ### Implementation
 
