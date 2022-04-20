@@ -66,26 +66,37 @@ These are the materials needed for the project:
 
 - Price: $32.90
 - Source: [DigiKey](https://www.digikey.com/catalog/en/partgroup/grove-emg-detector/59501)
+
 ### Implementation
 - All of the version are using LCD as a main display.
 - A buzzer serves as a speaker to notify the users when they have failed.
 - A random number generator: keep making the objectives different patterns.
+- To make the project more interactive, EMG Detector is used. Here is my old project for more details about this sensor: [Github](https://github.com/dotranquochung/Muscle-Sensor/wiki)
  
 #### **Version 1: Playing Dinosaur Game with Buttons**
 - This version allows users to interact with the Dinosaur using buttons.
+##### Wiring/Circuit Diagram
 
 #### **Version 2: Playing Dinosaur Game with Joystick**
 - This version allows users to interact with the Dinosaur using joystick.
+##### Wiring/Circuit Diagram
 
 #### **Version 3: Playing Dinosaur Game with EMG Detector (Bicep)**
 - This version allows users to interact with the Dinosaur using their own muscle to control. 
-
-## Wiring/Circuit Diagram
+##### Wiring/Circuit Diagram
 
 ## Coding ideas
+### Version 1
+### Version 2
+### Version 3
 
 ## Demonstration of the Kid Toy
+### Version 1
+### Version 2
+### Version 3
 
-## Problems
+## Problem/Challenging
+- Random number generator.
+- Wiring problems by using EMG Detector.
 
 ## Conclusion and Thoughts
