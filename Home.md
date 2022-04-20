@@ -1,12 +1,13 @@
 # Welcome to the Final Project: Implementing Kids Toy!
-
+### **Course:** ECE 387 - Miami University
+### **Author:** Hung Do
 ## Introduction to the Project
 ### Project Idea
-- By using Arduino Uno Rev 3.0 and various sensors/peripherals, I will implement Chrome Dinosaur Game. The difference is that I will implement various ways to play the Chrome Dinosaur Game. 
-- I believe Dinosaur Game is attractive and playable for children. It can be implemented in a active way by using EMG Detector (muscle sensor). 
-
+- By using Arduino Uno Rev 3.0 and various sensors/peripherals, I will implement Google Chrome Dinosaur Game. The difference is that I will implement various ways to play the Chrome Dinosaur Game. By taking used of the sensors/equipment that I current have, I want to make the game much more interesting and interactive.
+- I believe Dinosaur Game is attractive and playable for children. It can be implemented in a active way by using EMG Detector (muscle sensor) and Joystick. 
+**GIF Demo: Dinosaur Game**
 ![Dino_non-birthday_version](https://user-images.githubusercontent.com/49627097/164121700-14d95ced-508e-4a3d-a9ce-e7057b5c852f.gif)
-
+Source of GIF: [Google Chrome](https://www.blog.google/products/chrome/chrome-dino/)
 
 ### Materials and Source
 These are the materials needed for the project:
@@ -59,7 +60,6 @@ These are the materials needed for the project:
 - Price: $0.1
 - Source: [DigiKey](https://www.digikey.com/en/products/detail/tubedepot/293-1K-RC/10487931?utm_adgroup=Resistors&utm_source=google&utm_medium=cpc&utm_campaign=Shopping_DK%2BSupplier_TubeDepot&utm_term=&utm_content=Resistors&gclid=CjwKCAjwu_mSBhAYEiwA5BBmf799cZTmUqB6UgIH5eP2crlnPwB4y5AeX-4zjd1Vej_GQ1da7bLijhoCIKQQAvD_BwE)
 
-
 9. x1 Grove EMG Detector kit
 
 ![emg_detector_kit-removebg-preview](https://user-images.githubusercontent.com/49627097/164119780-7d2d2fee-b2af-4b7a-8deb-f0a471846b3a.png)
@@ -67,9 +67,25 @@ These are the materials needed for the project:
 - Price: $32.90
 - Source: [DigiKey](https://www.digikey.com/catalog/en/partgroup/grove-emg-detector/59501)
 ### Implementation
+- All of the version are using LCD as a main display.
+- A buzzer serves as a speaker to notify the users when they have failed.
+- A random number generator: keep making the objectives different patterns.
+ 
+#### **Version 1: Playing Dinosaur Game with Buttons**
+- This version allows users to interact with the Dinosaur using buttons.
+
+#### **Version 2: Playing Dinosaur Game with Joystick**
+- This version allows users to interact with the Dinosaur using joystick.
+
+#### **Version 3: Playing Dinosaur Game with EMG Detector (Bicep)**
+- This version allows users to interact with the Dinosaur using their own muscle to control. 
 
 ## Wiring/Circuit Diagram
 
+## Coding ideas
+
 ## Demonstration of the Kid Toy
+
+## Problems
 
 ## Conclusion and Thoughts
