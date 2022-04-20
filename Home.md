@@ -5,7 +5,7 @@
 ### Project Idea
 - By using Arduino Uno Rev 3.0 and various sensors/peripherals, I will implement Google Chrome Dinosaur Game. The difference is that I will implement various ways to play the Chrome Dinosaur Game. By taking used of the sensors/equipment that I current have, I want to make the game much more interesting and interactive.
 - I believe Dinosaur Game is attractive and playable for children. It can be implemented in a active way by using EMG Detector (muscle sensor) and Joystick. 
-**GIF Demo: Dinosaur Game**
+- **GIF Demo: Dinosaur Game**
 ![Dino_non-birthday_version](https://user-images.githubusercontent.com/49627097/164121700-14d95ced-508e-4a3d-a9ce-e7057b5c852f.gif)
 Source of GIF: [Google Chrome](https://www.blog.google/products/chrome/chrome-dino/)
 
