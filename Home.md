@@ -77,28 +77,19 @@ These are the materials needed for the project:
  
 #### **Version 1: Playing Dinosaur Game with Buttons**
 - This version allows users to interact with the Dinosaur using buttons.
-##### Wiring/Circuit Diagram
 
-#### **Version 2: Playing Dinosaur Game with Joystick**
-- This version allows users to interact with the Dinosaur using joystick.
-##### Wiring/Circuit Diagram
-
-#### **Version 3: Playing Dinosaur Game with EMG Detector (Bicep)**
+#### **Version 2: Playing Dinosaur Game with EMG Detector (Bicep)**
 - This version allows users to interact with the Dinosaur using their own muscle to control. 
-##### Wiring/Circuit Diagram
 
-## Coding ideas
-### Version 1
-### Version 2
-### Version 3
+## Wiring/Circuit Diagram
+
 
 ## Demonstration of the Kid Toy
 ### Version 1
 ### Version 2
-### Version 3
 
 ## Problem/Challenging
 - Random number generator.
-- Wiring problems by using EMG Detector.
+- Wiring problems by using EMG Detector. The bicep transmit the analog signal and the Arduino convert to digital can take time / delay to process. Therefore, the response time is not desired.
 
 ## Conclusion and Thoughts
