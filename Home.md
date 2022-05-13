@@ -69,6 +69,12 @@ These are the materials needed for the project:
 - Price: $32.90
 - Source: [DigiKey](https://www.digikey.com/catalog/en/partgroup/grove-emg-detector/59501)
 
+10. Button
+
+![button-removebg-preview](https://user-images.githubusercontent.com/49627097/168220635-584132ad-43d5-48e8-ac5d-de67cb720dd4.png)
+
+- Price: $0.01
+- Source: [Amazon](https://www.amazon.com/Gikfun-6x6x5mm-Switch-Button-Arduino/dp/B00R17XUFC/ref=sr_1_4?keywords=buttons+arduino&qid=1652421426&sr=8-4)
 ### Implementation
 - All of the version are using LCD as a main display.
 - A buzzer serves as a speaker to notify the users when they have failed.
@@ -83,9 +89,13 @@ These are the materials needed for the project:
 
 ## Wiring/Circuit Diagram
 
+![diagram](https://user-images.githubusercontent.com/49627097/168221074-7e8acf78-9a0a-457f-bfcf-2a96452d1ad6.jpg)
+
 
 ## Demonstration of the Kid Toy
 ### Version 1
+Youtube link: https://youtube.com/shorts/3o6wf7yPeF0?feature=share
+
 ### Version 2
 
 ## Problem/Challenging
