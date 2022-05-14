@@ -4,7 +4,7 @@
 ## Introduction to the Project
 ### Project Idea
 - By using Arduino Uno Rev 3.0 and various sensors/peripherals, I will implement Google Chrome Dinosaur Game. The difference is that I will implement various ways to play the Chrome Dinosaur Game. By taking used of the sensors/equipment that I current have, I want to make the game much more interesting and interactive.
-- I believe Dinosaur Game is attractive and playable for children. It can be implemented in a active way by using EMG Detector (muscle sensor) and Joystick. 
+- I believe Dinosaur Game is attractive and playable for children. It can be implemented in a active way by using EMG Detector (muscle sensor) and Joystick or can be simple using a button.
 - **GIF Demo: Dinosaur Game**
 
 ![Dino_non-birthday_version](https://user-images.githubusercontent.com/49627097/164121700-14d95ced-508e-4a3d-a9ce-e7057b5c852f.gif)
@@ -96,10 +96,10 @@ These are the materials needed for the project:
 ### Version 1
 Youtube link: https://youtube.com/shorts/3o6wf7yPeF0?feature=share
 
-### Version 2
-
 ## Problem/Challenging
 - Random number generator.
 - Wiring problems by using EMG Detector. The bicep transmit the analog signal and the Arduino convert to digital can take time / delay to process. Therefore, the response time is not desired.
 
 ## Conclusion and Thoughts
+- This project is does not have many peripherals for interactive playing / learning. It is a simple game to understand to play and a little competitive because it has a high score record.
+- In the future, this game can be implemented more interactive: optimize the EMG sensor to record the correct response of human muscle. If the simple muscle like bicep can be recorded and output real-time for the character in game to response, the game can be implemented for the human jumping. This can lead to another field: simple exercise game good for human health.
